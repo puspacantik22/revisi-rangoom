@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RANGOOM - Sabun Kelor Hipoalergenik</title>
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+:root{
+    --forest:#2E7D32;
+    --sage:#A3B18A;
+    --white:#ffffff;
+    --light:#f7faf7;
+    --dark:#1f2937;
+    --shadow:0 10px 30px rgba(0,0,0,0.08);
+    --radius:18px;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:var(--light);
+    color:var(--dark);
+    line-height:1.6;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+section{
+    padding:80px 0;
+}
+
+h2{
+    text-align:center;
+    color:var(--forest);
+    margin-bottom:40px;
+    font-size:2rem;
+}
+
+.card{
+    background:white;
+    border-radius:var(--radius);
+    padding:25px;
+    box-shadow:var(--shadow);
+}
+
+.btn{
+    display:inline-block;
+    padding:14px 26px;
+    border-radius:50px;
+    text-decoration:none;
+    transition:.3s;
+    font-weight:600;
+}
+
+.btn-primary{
+    background:var(--forest);
+    color:white;
+}
+
+.btn-primary:hover{
+    transform:translateY(-3px);
+}
+
+.btn-secondary{
+    background:var(--sage);
+    color:white;
+}
+
+.btn-secondary:hover{
+    transform:translateY(-3px);
+}
+
+/* HERO */
+.hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    background:linear-gradient(
+    rgba(255,255,255,.9),
+    rgba(255,255,255,.9)),
+    url("https://images.unsplash.com/photo-1501004318641-b39e6451bec6?q=80&w=1600");
+    background-size:cover;
+    background-position:center;
+}
+
+.hero-content{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+    align-items:center;
+}
+
+.hero-text h1{
+    font-size:4rem;
+    color:var(--forest);
+}
+
+.hero-text p{
+    margin:20px 0;
+    font-size:1.1rem;
+}
+
+.hero-buttons{
+    display:flex;
+    gap:15px;
+    flex-wrap:wrap;
+}
+
+.hero-image img{
+    width:100%;
+    border-radius:20px;
+    box-shadow:var(--shadow);
+}
+
+/* PRODUCT */
+.product-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+    align-items:center;
+}
+
+.product-grid img{
+    width:100%;
+    border-radius:20px;
+    box-shadow:var(--shadow);
+}
+
+.benefits{
+    margin-top:20px;
+}
+
+.benefits li{
+    margin:10px 0;
+    list-style:none;
+}
+
+.benefits i{
+    color:var(--forest);
+    margin-right:10px;
+}
+
+/* FARMER */
+.farmer-card{
+    max-width:800px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:250px 1fr;
+    gap:30px;
+    align-items:center;
+}
+
+.farmer-card img{
+    width:100%;
+    border-radius:20px;
+}
+
+/* BATCH */
+.batch-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.batch-item{
+    text-align:center;
+}
+
+.batch-item h3{
+    color:var(--forest);
+    margin-bottom:10px;
+}
+
+/* VIDEOS */
+.video-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(350px,1fr));
+    gap:25px;
+}
+
+.video-card iframe{
+    width:100%;
+    height:250px;
+    border:none;
+    border-radius:15px;
+}
+
+/* SOCIAL */
+.social-buttons,
+.market-buttons{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.social-buttons a,
+.market-buttons a{
+    min-width:200px;
+    text-align:center;
+}
+
+/* CONTACT */
+.contact-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.contact-card{
+    text-align:center;
+}
+
+.contact-card i{
+    font-size:2rem;
+    color:var(--forest);
+    margin-bottom:15px;
+}
+
+/* FOOTER */
+footer{
+    background:var(--forest);
+    color:white;
+    text-align:center;
+    padding:40px 20px;
+}
+
+/* SCROLL ANIMATION */
+.hidden{
+    opacity:0;
+    transform:translateY(40px);
+    transition:all .8s ease;
+}
+
+.show{
+    opacity:1;
+    transform:translateY(0);
+}
+
+@media(max-width:768px){
+
+.hero-content,
+.product-grid,
+.farmer-card{
+    grid-template-columns:1fr;
+}
+
+.hero{
+    text-align:center;
+}
+
+.hero-text h1{
+    font-size:3rem;
+}
+
+.hero-buttons{
+    justify-content:center;
+}
+}
+</style>
+</head>
+<body>
+
+<!-- ================= HERO SECTION ================= -->
+<section class="hero">
+<div class="container hero-content">
+
+<div class="hero-text">
+<h1>RANGOOM</h1>
+<p>Sabun Kelor Hipoalergenik dengan Transparansi melalui QR Code</p>
+
+<div class="hero-buttons">
+<a href="#tentang" class="btn btn-primary">Pelajari Lebih Lanjut</a>
+
+
+
+<!-- EDIT MARKETPLACE LINKS HERE -->
+<a href="#" class="btn btn-secondary">Marketplace</a>
+</div>
+</div>
+
+<div class="hero-image">
+
+<!-- EDIT PRODUCT IMAGE HERE -->
+<a href="https://ibb.co.com/4nvzm1hv"><img src="https://i.ibb.co.com/7dMPYksM/KEMASAN-RANGOOM.png" alt="KEMASAN-RANGOOM" border="0"></a>
+</div>
+
+</div>
+</section>
+
+<!-- ================= TENTANG PRODUK ================= -->
+<section id="tentang" class="hidden">
+<div class="container">
+
+<h2>Tentang Rangoom</h2>
+
+<div class="product-grid">
+
+<div>
+
+<!-- EDIT PRODUCT IMAGE HERE -->
+<a href="https://imgbb.com/"><img src="https://i.ibb.co.com/67mGRktT/botol-rangoom.jpg" alt="botol rangoom" border="0"></a>
+
+</div>
+
+<div>
+
+<!-- EDIT PRODUCT DESCRIPTION HERE -->
+<p>
+RANGOOM adalah sabun kelor hipoalergenik yang dikembangkan untuk memberikan
+perawatan kulit yang aman, alami, dan berkelanjutan. Melalui sistem QR Code,
+konsumen dapat mengetahui informasi produk secara transparan mulai dari petani,
+asal bahan baku, hingga edukasi manfaat kelor.
+</p>
+
+<ul class="benefits">
+<li><i class="fas fa-leaf"></i>Berbahan daun kelor</li>
+<li><i class="fas fa-shield-heart"></i>Hipoalergenik</li>
+<li><i class="fas fa-qrcode"></i>Transparansi QR Code</li>
+<li><i class="fas fa-seedling"></i>Mendukung petani lokal</li>
+</ul>
+
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- ================= PROFIL PETANI ================= -->
+<section id="petani" class="hidden">
+<div class="container">
+
+<h2>Profil Petani</h2>
+
+<div class="card farmer-card">
+
+<div>
+
+<!-- EDIT FARMER INFORMATION HERE -->
+<img src="https://via.placeholder.com/400x500?text=Foto+Petani" alt="Petani">
+
+</div>
+
+<div>
+
+<!-- EDIT FARMER INFORMATION HERE -->
+<h3>Nama Petani: [Nama Petani]</h3>
+
+<p><strong>Lokasi:</strong> [Lokasi Petani]</p>
+
+<p><strong>Nomor Kontak:</strong> [Nomor Petani]</p>
+
+<br>
+
+<p>
+<strong>Deskripsi:</strong><br>
+[Cerita singkat petani]
+</p>
+
+</div>
+
+</div>
+
+</div>
+</section>
+
+<!-- ================= INFORMASI BATCH ================= -->
+<section id="batch" class="hidden">
+<div class="container">
+
+<h2>Informasi Batch</h2>
+
+<div class="batch-grid">
+
+<div class="card batch-item">
+<h3>Batch Number</h3>
+<p>[BATCH-001]</p>
+</div>
+
+<div class="card batch-item">
+<h3>Tanggal Produksi</h3>
+<p>[DD/MM/YYYY]</p>
+</div>
+
+<div class="card batch-item">
+<h3>Asal Daun Kelor</h3>
+<p>[Lokasi]</p>
+</div>
+
+<div class="card batch-item">
+<h3>Status Produk</h3>
+<p>[Prototype / Production]</p>
+</div>
+
+</div>
+
+</div>
+</section>
+
+<!-- ================= VIDEO EDUKASI ================= -->
+<section id="video" class="hidden">
+<div class="container">
+
+<h2>Video Edukasi</h2>
+
+<div class="video-grid">
+
+<div class="card video-card">
+
+<h3>Video Edukasi Sabun Herbal</h3>
+<br>
+
+<!-- EDIT YOUTUBE LINK HERE -->
+<iframe src="https://https://youtu.be/cBdBLRvwoXU"></iframe>
+
+
+</div>
+
+</div>
+
+</div>
+</section>
+
+<!-- ================= MEDIA SOSIAL ================= -->
+<section id="sosial" class="hidden">
+<div class="container">
+
+<h2>Media Sosial</h2>
+
+<div class="social-buttons">
+
+<!-- EDIT SOCIAL MEDIA LINKS HERE -->
+<a href="https://instagram.com/rangoomcare" target="_blank" class="btn btn-primary">
+<i class="fab fa-instagram"></i> Instagram
+</a>
+
+
+</div>
+
+</div>
+</section>
+
+<!-- ================= MARKETPLACE ================= -->
+<section id="marketplace" class="hidden">
+<div class="container">
+
+<h2>Marketplace</h2>
+
+<div class="market-buttons">
+
+<!-- EDIT MARKETPLACE LINKS HERE -->
+<a href="https://shopee.co.id/dzikradhiya" target="_blank" class="btn btn-primary">
+<i class="fas fa-store"></i> Shopee
+</a>
+
+
+</div>
+
+</div>
+</section>
+
+<!-- ================= KONTAK TIM ================= -->
+<section id="kontak" class="hidden">
+<div class="container">
+
+<h2>Hubungi Kami</h2>
+
+<div class="contact-grid">
+
+<div class="card contact-card">
+
+<i class="fas fa-users"></i>
+
+<!-- EDIT CONTACT INFORMATION HERE -->
+<h3>Nama Tim</h3>
+<p>[Rangoom Care Indonesia]</p>
+
+</div>
+
+<div class="card contact-card">
+
+<i class="fab fa-whatsapp"></i>
+
+<!-- EDIT CONTACT INFORMATION HERE -->
+<h3>WhatsApp</h3>
+<p>[08990212073]</p>
+
+</div>
+
+<div class="card contact-card">
+
+<i class="fas fa-envelope"></i>
+
+<!-- EDIT CONTACT INFORMATION HERE -->
+<h3>Email</h3>
+<p>[rangoomcare@gmail.com]</p>
+
+</div>
+
+</div>
+
+</div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+
+<h2 style="color:white;margin-bottom:10px;">RANGOOM</h2>
+
+<p><em>"Nature in every wash"</em></p>
+
+<br>
+
+<p>
+© 2026 RANGOOM. All Rights Reserved.
+</p>
+
+</footer>
+
+<script>
+
+/* ==========================================
+SCROLL ANIMATION
+========================================== */
+
+const observer = new IntersectionObserver((entries)=>{
+entries.forEach(entry=>{
+if(entry.isIntersecting){
+entry.target.classList.add('show');
+}
+});
+});
+
+document.querySelectorAll('.hidden').forEach((el)=>{
+observer.observe(el);
+});
+
+</script>
+
+</body>
+</html>
+
